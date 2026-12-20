@@ -1,5 +1,4 @@
 import { About, Contact, Experience, Hero, Navigation, Philosophy, Projects, Writing } from '@/components/sections';
-import { Analytics } from '@vercel/analytics/react';
 
 function App() {
   return (
@@ -12,7 +11,6 @@ function App() {
       <Projects />
       <Writing />
       <Contact />
-      <Analytics />
     </main>
   );
 }

@@ -7,7 +7,7 @@ Personal portfolio for me. A single-page React app that covers work experience, 
 - React 19 + TypeScript, bundled with Vite
 - Tailwind CSS v4 (CSS-first config in `src/index.css`)
 - motion for scroll and hover animation
-- Vercel for deployment and web analytics
+- Cloudflare Pages for deployment and Cloudflare Web Analytics
 
 ## Getting started
 
@@ -48,4 +48,9 @@ src/
 
 ## Deploy
 
-Push to the main branch on GitHub. Vercel builds with `pnpm build` and serves the static output. Analytics runs through the Vercel dashboard.
+Hosted on Cloudflare as a static-assets Worker. `wrangler.jsonc` serves the Vite build output (`dist`) and falls back to `index.html` for client-side routes. In the Cloudflare Git integration use:
+
+- Build command: `pnpm build`
+- Deploy command: `npx wrangler deploy`
+
+Web analytics are enabled in the Cloudflare dashboard. To deploy manually: `pnpm build && npx wrangler deploy`.
