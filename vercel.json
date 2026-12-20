@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://tamyustian.com/:path*",
+      "statusCode": 301
+    }
+  ]
+}

@@ -54,3 +54,5 @@ Hosted on Cloudflare as a static-assets Worker. `wrangler.jsonc` serves the Vite
 - Deploy command: `npx wrangler deploy`
 
 Web analytics are enabled in the Cloudflare dashboard. To deploy manually: `pnpm build && npx wrangler deploy`.
+
+`vercel.json` keeps the old Vercel deployment (`tamarayustian.vercel.app`) redirecting permanently to `https://tamyustian.com`.
