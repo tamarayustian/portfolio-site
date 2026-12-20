@@ -55,4 +55,4 @@ Hosted on Cloudflare as a static-assets Worker. `wrangler.jsonc` serves the Vite
 
 Web analytics are enabled in the Cloudflare dashboard. To deploy manually: `pnpm build && npx wrangler deploy`.
 
-`vercel.json` keeps the old Vercel deployment (`tamarayustian.vercel.app`) redirecting permanently to `https://tamyustian.com`.
+`vercel.json` keeps the old Vercel deployment (`tamarayustian.vercel.app`) as a redirect-only surface: it publishes `vercel-redirect/index.html`, which sends the root to `https://tamyustian.com`, while every other path gets a 301 redirect.

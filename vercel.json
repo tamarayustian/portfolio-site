@@ -1,8 +1,12 @@
 {
+  "framework": null,
+  "installCommand": "true",
+  "buildCommand": "true",
+  "outputDirectory": "vercel-redirect",
   "redirects": [
     {
-      "source": "/:path*",
-      "destination": "https://tamyustian.com/:path*",
+      "source": "/:rest(.*)",
+      "destination": "https://tamyustian.com/:rest",
       "statusCode": 301
     }
   ]
