@@ -38,8 +38,16 @@ export const projectsHeading = 'Selected projects';
 
 export const projects: Project[] = [
   {
+    title: 'Stewards',
+    description: 'Split expenses with friends without the awkward — log what you paid, then ping a friendly reminder when it\u2019s time to settle up.',
+    tags: ['Next.js', 'TypeScript', 'PostgreSQL', 'Vercel'],
+    image: '/projects/stewards.png',
+    url: 'https://stewards-nine.vercel.app',
+    status: 'live',
+  },
+  {
     title: 'Arise Asia',
-    description: 'The main site for a young-adults movement across Asia. I build its event conferences landing pages and keep the international editions consistent.',
+    description: 'The main site for a young-adults movement across Asia. I built its event conferences landing pages and kept the international editions consistent.',
     tags: ['React', 'TailwindCSS', 'Vercel'],
     image: '/projects/arise-asia.png',
     url: 'https://www.ariseasia.org',
@@ -73,13 +81,6 @@ export const projects: Project[] = [
     status: 'live',
   },
   {
-    title: 'Stewards',
-    description: 'Split expenses with friends without the awkward — log what you paid, then ping a friendly reminder when it\u2019s time to settle up.',
-    tags: [],
-    url: 'https://stewards-nine.vercel.app',
-    status: 'soon',
-  },
-  {
     title: 'Ripple Out Worship',
     description: "Built by Harvest Mission Community Church to get lyrics and chords where they're needed, and keep the logistics out of the service.",
     tags: ['React', 'TypeScript', 'Express'],
@@ -103,12 +104,12 @@ export const experienceRoles: ExperienceRole[] = [
   {
     lane: 'work',
     from: { month: 5, year: 2024 },
-    to: null,
+    to: { month: 11, year: 2026 },
     title: 'Full-Stack Developer',
     company: 'Arise Asia',
     url: 'https://www.ariseasia.org',
     roleType: 'Freelance',
-    bullets: ['Ships landing pages for global events in under a week, from build to zero-downtime launch.', 'Turns varied designer mockups into a consistent, reusable component library.', 'Keeps 5+ international sites updated weekly, juggling quick-turn content requests from stakeholders.'],
+    bullets: ['Shipped landing pages for global events in under a week, from build to zero-downtime launch.', 'Turned varied designer mockups into a consistent, reusable component library.', 'Kept 5+ international sites updated weekly, juggling quick-turn content requests from stakeholders.'],
     techStack: ['JavaScript', 'React', 'TailwindCSS', 'Vercel', 'Railway'],
   },
   {
